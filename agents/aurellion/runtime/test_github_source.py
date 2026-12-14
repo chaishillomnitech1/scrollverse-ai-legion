@@ -76,5 +76,17 @@ class GitHubReadOnlyAdapterTests(unittest.TestCase):
             self.adapter().fetch("chaishillomnitech1/scrollverse-ai-legion", "README.md", ref="feature/other")
 
 
+    def test_observatory_allowlist_is_public_and_path_scoped(self):
+        manifest = Path(__file__).resolve().parents[1] / "knowledge" / "github-public-allowlist.json"
+        data = json.loads(manifest.read_text(encoding="utf-8"))
+        entry = next(x for x in data["repositories"]
+                     if x["full_name"] == "chaishillomnitech1/scrollverse-omniversal-manifesto")
+        self.assertEqual(entry["scope"], "public")
+        self.assertEqual(entry["refs"], ["main"])
+        self.assertIn("OBSERVATORY/discoveries", entry["paths"])
+        self.assertIn("OBSERVATORY/pyramids", entry["paths"])
+        self.assertNotIn("OBSERVATORY/ingest", entry["paths"])
+
+
 if __name__ == "__main__":
     unittest.main()
