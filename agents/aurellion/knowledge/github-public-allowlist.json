@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-12",
+  "snapshot_date": "2026-12-14",
   "source": "GitHub connected owner inventory",
   "scope": "public-only",
-  "policy": "Read-only navigation allowlist. Private repositories are excluded. Each repository exposes only its default branch and the README, docs, agents, and .github path prefixes until a narrower source review authorizes more.",
+  "policy": "Read-only navigation allowlist. Private repositories are excluded. Each repository exposes only its default branch and the README, docs, agents, and .github path prefixes until a narrower source review authorizes more. The scrollverse-omniversal-manifesto entry includes a narrow Observatory read-only scope for the Atlas, curated discovery index, pyramid crosswalk, integration contract, schemas, source registry, and research protocol. Daily unreviewed ingestion records are intentionally excluded from AURELLION's initial read scope.",
   "repositories": [
     {
       "full_name": "chaishillomnitech1/Chaishillomnitech1",
@@ -1164,7 +1164,16 @@
         "README.md",
         "docs",
         "agents",
-        ".github"
+        ".github",
+        "OBSERVATORY/atlas",
+        "OBSERVATORY/discoveries",
+        "OBSERVATORY/pyramids",
+        "OBSERVATORY/integrations",
+        "OBSERVATORY/DISCOVERY-RECORD.schema.json",
+        "OBSERVATORY/INGEST-LEAD.schema.json",
+        "OBSERVATORY/SOURCES.json",
+        "OBSERVATORY/README.md",
+        "OBSERVATORY/RESEARCH-AND-EVIDENCE-PROTOCOL.md"
       ]
     },
     {

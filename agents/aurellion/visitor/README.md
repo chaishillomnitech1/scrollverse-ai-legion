@@ -26,3 +26,23 @@ Help visitors navigate the public ScrollVerse GitHub ecosystem: find the right r
 
 ## Deployment boundary
 This repository guide and GitHub Copilot custom agent are reusable project assets. They do not automatically create an anonymous public chatbot on GitHub or connect a model to visitors. A public visitor assistant requires an approved backend integration in scrollverse-platform, a public-source-only retrieval index, rate limiting, strict origin allowlists, abuse controls, privacy notices, accessibility checks, and staging acceptance tests. Production remains a separate approval.
+
+
+## Omniversal Knowledge Observatory — read-only research route
+
+AURELLION may retrieve only the public Observatory paths explicitly listed for `chaishillomnitech1/scrollverse-omniversal-manifesto` in `knowledge/github-public-allowlist.json`.
+
+Initial allowed paths:
+- `OBSERVATORY/atlas/`
+- `OBSERVATORY/discoveries/`
+- `OBSERVATORY/pyramids/`
+- `OBSERVATORY/integrations/`
+- `OBSERVATORY/DISCOVERY-RECORD.schema.json`
+- `OBSERVATORY/INGEST-LEAD.schema.json`
+- `OBSERVATORY/SOURCES.json`
+- `OBSERVATORY/README.md`
+- `OBSERVATORY/RESEARCH-AND-EVIDENCE-PROTOCOL.md`
+
+The daily ingestion review branch and its unreviewed source leads are not included in this initial scope. The bridge is GET-only through `GitHubReadOnlyAdapter`; no write, merge, deployment, promotion, or arbitrary URL operation is authorized. The host must inject a least-privilege read-only credential through its secret manager. No token belongs in the repository, browser, prompt, or logs.
+
+AURELLION should return the accession ID, canonical source references, review state, date/location precision, and limitations with each answer. Restricted Indigenous knowledge, sensitive locations, private witness details, and sources lacking permission remain excluded. A human curator alone can change canonical Observatory records.
